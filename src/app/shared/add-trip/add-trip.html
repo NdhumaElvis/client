@@ -1,0 +1,72 @@
+<div class="modal fade" id="addTripModal" tabindex="-1" aria-labelledby="addTripModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Add New Trip</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form [formGroup]="tripForm" (ngSubmit)="submit()">
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label>Trip ID</label>
+                            <input type="text" class="form-control" formControlName="tripId" />
+                        </div>
+                        <div class="col">
+                            <label>Vehicle</label>
+                            <select class="form-control" formControlName="vehicle">
+                                <option value="">Select Vehicle</option>
+                                <option value="Car A">Car A</option>
+                                <option value="Van B">Van B</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label>Driver</label>
+                            <input type="text" class="form-control" formControlName="driver" />
+                        </div>
+                        <div class="col">
+                            <label>Status</label>
+                            <select class="form-control" formControlName="status">
+                                <option value="pending">Pending</option>
+                                <option value="active">Active</option>
+                                <option value="completed">Completed</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label>Start Location</label>
+                            <input type="text" class="form-control" formControlName="startLocation" />
+                        </div>
+                        <div class="col">
+                            <label>End Location</label>
+                            <input type="text" class="form-control" formControlName="endLocation" />
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label>Start Time</label>
+                            <input type="datetime-local" class="form-control" formControlName="startTime" />
+                        </div>
+                        <div class="col">
+                            <label>End Time</label>
+                            <input type="datetime-local" class="form-control" formControlName="endTime" />
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Notes</label>
+                        <textarea class="form-control" rows="3" formControlName="notes"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Add Trip</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

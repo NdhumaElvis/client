@@ -1,0 +1,63 @@
+<header>
+    <h1>Trip Information</h1>
+</header>
+<section class="filters">
+    <input type="text" placeholder="Search by Trip ID or Location" class="search">
+    <select class="filter-select">
+        <option value="">All Vehicles</option>
+        <option value="carA">Car A</option>
+        <option value="vanB">Van B</option>
+    </select>
+    <select class="filter-select">
+        <option value="">All Status</option>
+        <option value="pending">Pending</option>
+        <option value="active">Active</option>
+        <option value="completed">Completed</option>
+    </select>
+    <button class="btn">Apply Filter</button>
+</section>
+
+<section class="trip-table">
+    <table>
+        <thead>
+            <tr>
+                <th>Trip ID</th>
+                <th>Vehicle</th>
+                <th>Driver</th>
+                <th>Start</th>
+                <th>End</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>TR-001</td>
+                <td>Car A</td>
+                <td>John D</td>
+                <td>10:00</td>
+                <td>12:30</td>
+                <td><span class="status completed">Completed</span></td>
+                <td><button class="btn small">View</button></td>
+            </tr>
+            <tr>
+                <td>TR-002</td>
+                <td>Van B</td>
+                <td>Alice S</td>
+                <td>09:00</td>
+                <td>11:15</td>
+                <td><span class="status active">Active</span></td>
+                <td><button class="btn small">View</button></td>
+            </tr>
+            <tr>
+                <td>TR-003</td>
+                <td>Car C</td>
+                <td>Bob M</td>
+                <td>08:30</td>
+                <td>10:00</td>
+                <td><span class="status pending">Pending</span></td>
+                <td><button class="btn small">View</button></td>
+            </tr>
+        </tbody>
+    </table>
+</section>
